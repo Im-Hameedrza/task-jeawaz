@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./CSS/font.css" />
+    <link rel="stylesheet" href="./CSS/style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <section class="container">
+      <section class="dashboard-container">
+        <header class="user-info-header">
+          <h2>اطلاعات کاربری <span>شما</span></h2>
+        </header>
+        <section class="reciever-info">
+          <h3 class="reciever-info_title">اطلاعات تحویل گیرنده</h3>
+          <div class="reciever-info_container">
+            <label for="fullname">نام و نام خانوادگی</label>
+            <input
+              class="receiver-info_input"
+              type="text"
+              id="fullname"
+              name="fullname"
+              placeholder="نام خود را وارد کنید"
+            />
+          </div>
+          <div class="reciever-info_container">
+            <label for="">شماره تماس گیرنده</label>
+            <input
+              class="receiver-info_input"
+              type="text"
+              id="phoneNumber"
+              name="phoneNumber"
+              placeholder="شماره تماس خود را وارد کنید"
+            />
+          </div>
+        </section>
+        <section class="reciever-address">
+          <div class="reciever-address_title">
+            <h3>آدرس تحویل</h3>
+            <span>انتخاب آدرس</span>
+          </div>
+          <div class="reciever-info_container container__space">
+            <label for="province">استان</label>
+            <select class="receiver-info_input" id="province" name="province">
+              <option value="">انتخاب کنید</option>
+            </select>
+          </div>
+          <div class="reciever-info_container container__space">
+            <label for="city">شهر</label>
+            <select class="receiver-info_input" id="city" name="city">
+              <option value="">انتخاب کنید</option>
+            </select>
+          </div>
+          <div class="reciever-info_container container__space">
+            <label for="plauqe">پلاک</label>
+            <input
+              class="receiver-info_input"
+              type="text"
+              id="plauqe"
+              name="plauqe"
+              placeholder="پلاک خود را وارد کنید"
+            />
+          </div>
+          <div class="reciever-info_container container__space">
+            <label for="postal-code">کد پستی</label>
+            <input
+              class="receiver-info_input"
+              type="text"
+              id="postal-code"
+              name="postal-code"
+              placeholder="کد پستی را وارد کنید"
+            />
+          </div>
+          <div class="reciever-info_container container__space postal-position">
+            <label for="address">نشان پستی</label>
+            <input
+              class="receiver-info_input postal"
+              type="text"
+              id="address"
+              name="address"
+              placeholder="آدرس خود را وارد کنید"
+            />
+          </div>
+        </section>
+        <section class="shipment-method container__space">
+          <div class="shipment-method_title">
+            <h2><span>انتخاب</span> نحوه ارسال</h2>
+          </div>
+          <button class="shipment-method_cart_quantity">
+            3 محصول در سبد خرید
+          </button>
+        </section>
+        <section class="method-box-container">
+          <section class="container_box">
+            <div class="select-type">
+              <div class="select-control">
+                <input type="radio" name="post" id="type-A" />
+                <label for="type-A">
+                  <div>تیپاکس با بیمه (1 تا 3 روز کاری)</div>
+                  <div>
+                    <span>45,000</span>
+                    <span>تومان</span>
+                  </div>
+                </label>
+              </div>
+              <div class="select-control">
+                <input type="radio" name="post" id="type-B" />
+                <label for="type-B">
+                  <div>پست پیشتاز (2 تا 5روز کاری)</div>
+                  <div>
+                    <span>80,000</span>
+                    <span>تومان</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+          </section>
+        </section>
+      </section>
+      <section class="order-container container__space">
+        <div class="order-header">
+          <h2 class="">
+            اطلاعات
+            <span>خرید </span>
+          </h2>
+        </div>
+        <div class="container-order-control">
+          <div class="imgae-container">
+            <img src="./Images/items/item1.svg" alt="" />
+          </div>
+          <div class="order-control-container">
+            <div class="order-control-title">
+              <h3>Hugo Just Different <br />هوگو بوس جاست دیفرنت </h3>
+              <span>۱۰۰ میل</span>
+            </div>
+            <div class="order-control">
+              <div class="price">
+                1,550,000
+                <span>تومان</span>
+              </div>
+              <div class="icons">
+                <div class="plus-icon">+</div>
+                <div class="count-icon">1</div>
+                <div class="trash-icon">
+                  <img src="./Images/trash.png" alt="" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="container-order-control">
+          <div class="imgae-container">
+            <img src="./Images/items/item1.svg" alt="" />
+          </div>
+          <div class="order-control-container">
+            <div class="order-control-title">
+              <h3>Hugo Just Different <br />هوگو بوس جاست دیفرنت </h3>
+              <span>۱۰۰ میل</span>
+            </div>
+            <div class="order-control">
+              <div class="price">
+                1,550,000
+                <span>تومان</span>
+              </div>
+              <div class="icons">
+                <div class="plus-icon">+</div>
+                <div class="count-icon">1</div>
+                <div class="trash-icon">
+                  <img src="./Images/trash.png" alt="" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="container-order-control no-border">
+          <div class="imgae-container">
+            <img src="./Images/items/item1.svg" alt="" />
+          </div>
+          <div class="order-control-container">
+            <div class="order-control-title">
+              <h3>Hugo Just Different <br />هوگو بوس جاست دیفرنت </h3>
+              <span>۱۰۰ میل</span>
+            </div>
+            <div class="order-control">
+              <div class="price">
+                1,550,000
+                <span>تومان</span>
+              </div>
+              <div class="icons">
+                <div class="plus-icon">+</div>
+                <div class="count-icon">1</div>
+                <div class="trash-icon">
+                  <img src="./Images/trash.png" alt="" />
+                </div>
+              </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="payment-container">
+          <div class="payment-subtotal">
+            <div class="purchase-amount">
+              <span> خرید شما:</span>
+              <span class="amount">
+                1,450,000 <span class="sm-font">تومان</span>
+              </span>
+            </div>
+            <div class="delivery-amount">
+              <span>هزینه ارسال:</span>
+              <span class="amount"> 0 <span class="sm-font">تومان</span></span>
+            </div>
+          </div>
+          <div class="total-payment">
+            <span>مبلغ قابل پرداخت:</span>
+            <span class=""
+              >8,450,000 <span class="amount sm-font">تومان</span></span
+            >
+          </div>
+        </div>
+
+        <div class="ziball-container">
+          <div class="ziball-image-container">
+            <img src="./Images/zarin.png" alt="" />
+          </div>
+          <div class="ziball-text">
+            <p>
+              پرداخت امن با کارت‌های عضو شتاب از طریق <span>درگاه زیبال </span>
+            </p>
+          </div>
+        </div>
+
+        <div class="btn-container">
+          <button class="btn">پرداخت و خرید محصول</button>
+        </div>
+      </section>
+    </section>
+  </body>
+</html>
